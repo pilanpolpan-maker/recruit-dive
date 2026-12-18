@@ -1,0 +1,28 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+
+[[mods]]
+modId="recruitsnofloat"
+version="1.0.0"
+displayName="Recruits No Float"
+description='''
+Makes recruits wearing Create diving boots completely ignore water in pathfinding and stop floating/jumping underwater.
+'''
+
+[[mixins]]
+config="recruitsnofloat.mixins.json"
+
+[[dependencies.recruitsnofloat]]
+    modId="neoforge"
+    type="required"
+    versionRange="[21.1,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.recruitsnofloat]]
+    modId="minecraft"
+    type="required"
+    versionRange="[1.21.1,1.22)"
+    ordering="NONE"
+    side="BOTH"
